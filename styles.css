@@ -2066,3 +2066,80 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
     animation: none !important;
   }
 }
+
+/* Sky-blue palette and drifting cloud layers */
+:root {
+  --navy: #07395f;
+  --navy-2: #075487;
+  --blue: #138fd0;
+  --blue-bright: #51c2ef;
+  --pale: #eff9ff;
+  --line: #dceef8;
+}
+.hero {
+  background:
+    radial-gradient(ellipse at 78% 22%, rgba(114, 218, 255, .36), transparent 35%),
+    radial-gradient(ellipse at 12% 90%, rgba(27, 159, 220, .32), transparent 38%),
+    linear-gradient(118deg, #08679f 0%, #0d83bd 58%, #22a8dc 100%);
+}
+.hero::after {
+  position: absolute;
+  top: 4%;
+  left: -50%;
+  width: 200%;
+  height: 72%;
+  background-image:
+    radial-gradient(ellipse 48px 27px at 92px 129px, rgba(255,255,255,.45) 98%, transparent 100%),
+    radial-gradient(ellipse 68px 42px at 145px 119px, rgba(255,255,255,.45) 98%, transparent 100%),
+    radial-gradient(ellipse 51px 29px at 205px 132px, rgba(255,255,255,.45) 98%, transparent 100%),
+    radial-gradient(ellipse 64px 34px at 398px 51px, rgba(255,255,255,.34) 98%, transparent 100%),
+    radial-gradient(ellipse 89px 44px at 447px 46px, rgba(255,255,255,.34) 98%, transparent 100%),
+    radial-gradient(ellipse 47px 24px at 506px 57px, rgba(255,255,255,.34) 98%, transparent 100%);
+  background-repeat: repeat-x;
+  background-size: 560px 190px;
+  content: "";
+  opacity: .48;
+  pointer-events: none;
+  animation: clouds-flow 48s linear infinite;
+}
+.hero h1 span,
+.contact-copy h2 span,
+.approach-copy h2 span {
+  color: #bceeff;
+  text-shadow: 0 0 26px rgba(139, 226, 255, .25);
+}
+.text-link-light {
+  color: #fff;
+}
+.approach {
+  background:
+    radial-gradient(ellipse at 18% 45%, rgba(67, 192, 242, .24), transparent 38%),
+    linear-gradient(120deg, #075b8d, #087fb4 72%, #159ccc);
+}
+.contact-section {
+  background:
+    radial-gradient(ellipse at 77% 40%, rgba(94, 210, 255, .32), transparent 38%),
+    linear-gradient(115deg, #075b8d, #087fb4 70%, #159ccc);
+}
+.button-primary {
+  background: linear-gradient(110deg, #138fd0 0%, #38b8e9 55%, #138fd0 100%);
+  box-shadow: 0 10px 28px rgba(0, 126, 190, .26);
+}
+.filter-button:hover,
+.filter-button.is-active {
+  border-color: #138fd0;
+  background: linear-gradient(110deg, #138fd0, #0879b8);
+}
+@keyframes clouds-flow {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 560px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::after {
+    animation: none !important;
+  }
+}
