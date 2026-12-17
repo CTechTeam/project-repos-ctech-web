@@ -99,8 +99,26 @@ enquiryForm.addEventListener("submit", (event) => {
   event.preventDefault();
   if (!enquiryForm.reportValidity()) return;
 
-  formStatus.textContent = "Thanks! The form is working, but it isn't connected to an email service yet, so your enquiry hasn't been sent.";
-  enquiryForm.reset();
+  const formData = new FormData(enquiryForm);
+  const name = formData.get("name").trim();
+  const email = formData.get("email").trim();
+  const interest = formData.get("interest");
+  const message = [
+    "Hi CTech Cloud Academy, I'd like to learn more.",
+    "",
+    `Name: ${name}`,
+    `Email: ${email}`,
+    `Interested in: ${interest}`,
+  ].join("\n");
+  const whatsappUrl = `https://wa.me/919481852969?text=${encodeURIComponent(message)}`;
+
+  formStatus.textContent = "Opening WhatsApp...";
+  const whatsappWindow = window.open(whatsappUrl, "_blank");
+  if (whatsappWindow) {
+    whatsappWindow.opener = null;
+  } else {
+    formStatus.textContent = "Please allow pop-ups, or use the WhatsApp button to continue.";
+  }
 });
 
 document.querySelector("#current-year").textContent = new Date().getFullYear();
