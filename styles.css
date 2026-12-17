@@ -256,6 +256,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .footer-brand .brand { width: 194px; height: 54px; border-radius: 4px; }
 .footer-brand .brand-logo { width: 194px; height: 54px; }
 .footer-brand p { margin: 8px 0 0; color: #8193ad; font-size: 10px; line-height: 1.7; }
+.footer-instagram { display: inline-flex; align-items: center; gap: 8px; margin-top: 15px; color: #b7c5d8; font-size: 10px; transition: color .2s ease; }
+.footer-instagram:hover, .footer-instagram:focus-visible { color: #fff; }
+.footer-instagram svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.footer-instagram .instagram-icon-dot { fill: currentColor; stroke: none; }
 .footer-links { display: flex; gap: 84px; padding-top: 11px; }
 .footer-links > div { display: grid; gap: 9px; align-content: start; }
 .footer-links strong { margin-bottom: 4px; color: white; font-size: 10px; }
