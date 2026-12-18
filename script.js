@@ -65,6 +65,7 @@ const courses = {
 const courseDialog = document.querySelector("#course-dialog");
 const dialogTitle = document.querySelector("#dialog-title");
 const dialogDescription = document.querySelector("#dialog-description");
+const dialogFee = document.querySelector("#dialog-fee");
 const dialogTopics = document.querySelector("#dialog-topics");
 const dialogCta = document.querySelector("#dialog-cta");
 
@@ -75,6 +76,7 @@ document.querySelectorAll(".program-details").forEach((button) => {
 
     dialogTitle.textContent = course.title;
     dialogDescription.textContent = course.description;
+    dialogFee.textContent = "₹40,000";
     dialogTopics.replaceChildren(
       ...course.topics.map((topic) => {
         const item = document.createElement("li");

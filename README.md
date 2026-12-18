@@ -9,8 +9,8 @@ Open `index.html` in a browser, or serve this folder with a local static web ser
 ## Interactions
 
 - Filter the program cards by learning area.
-- Open each program for an overview and topic list.
+- Open each program for an overview, topic list, and fee (₹40,000 per course).
 - Use the responsive navigation and FAQ accordions.
-- Validate and submit the enquiry form for a demo-only confirmation.
+- Send a course enquiry through WhatsApp from the enquiry form.
 
-The enquiry form is front-end only and does not send or store submissions. Connect it to an approved email service or backend before publishing. Replace the sample program descriptions and update contact details as the academy's offerings are confirmed.
+Replace the sample program descriptions and update course pricing and contact details as the academy's offerings are confirmed.
